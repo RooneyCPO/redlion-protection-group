@@ -182,6 +182,23 @@ h2.section-title em{font-style:italic;color:var(--oxblood);font-weight:300}
 .photo-band blockquote{margin-top:40px;font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.5;color:var(--gold-2);padding-left:18px;border-left:2px solid var(--gold);max-width:38ch}
 @media (max-width:860px){.photo-band{grid-template-columns:1fr}.photo-band .img-side{min-height:360px}.photo-band .text-side{padding:60px var(--gutter)}}
 
+.alliance{padding:120px var(--gutter);background:var(--ivory-2);position:relative}
+.alliance-head{max-width:900px;margin:0 auto 72px;text-align:center}
+.alliance-head h2{margin:16px auto 28px}
+.alliance-head .lede{color:var(--ink-2)}
+.alliance-pair{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1fr auto 1fr;gap:48px;align-items:start}
+.alliance-co{text-align:center}
+.alliance-co img{display:block;width:100%;max-width:260px;height:auto;aspect-ratio:1;margin:0 auto 32px;box-shadow:0 18px 40px rgba(15,11,10,.2)}
+.alliance-co p{font-size:16px;line-height:1.7;color:var(--ink-2);max-width:44ch;margin:0 auto 14px;font-weight:300}
+.alliance-co p strong{font-weight:500;color:var(--ink)}
+.alliance-amp{font-family:var(--serif);font-style:italic;font-weight:300;font-size:64px;line-height:1;color:var(--oxblood);margin-top:98px}
+.alliance-body{max-width:1080px;margin:64px auto 0;padding-top:56px;border-top:1px solid var(--line);columns:2;column-gap:64px}
+.alliance-body p{font-size:17px;line-height:1.7;color:var(--ink-2);margin-bottom:22px;font-weight:300;break-inside:avoid}
+.alliance-quote{max-width:900px;margin:48px auto 0;text-align:center;font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(24px,2.6vw,36px);line-height:1.35;color:var(--ink)}
+.alliance-contact{text-align:center;margin-top:28px;font-size:15px;color:var(--ink-2)}
+.alliance-contact a{color:var(--oxblood);border-bottom:1px solid currentColor}
+@media (max-width:860px){.alliance{padding:80px var(--gutter)}.alliance-head{margin-bottom:48px}.alliance-pair{grid-template-columns:1fr;gap:32px}.alliance-amp{margin:0;text-align:center;font-size:48px}.alliance-co img{max-width:220px}.alliance-body{columns:1;margin-top:48px;padding-top:40px}}
+
 .promise{padding:120px var(--gutter);background:var(--paper);position:relative}
 .promise-head{max-width:var(--max);margin:0 auto 80px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
 .promise-head p{font-family:var(--serif);font-size:22px;line-height:1.5;font-style:italic;max-width:44ch;color:var(--ink-2);font-weight:300}
@@ -319,9 +336,8 @@ footer{background:var(--ink);color:var(--ivory);padding:80px var(--gutter) 32px}
 .partner-grid{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
 .partner-card{padding:56px 32px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;border-bottom:1px solid var(--line);border-right:1px solid var(--line);transition:background .4s ease;min-height:220px;background:var(--paper);color:inherit}
 .partner-card:hover{background:var(--ivory)}
-.partner-logo{height:64px;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-style:italic;font-size:22px;font-weight:400;color:var(--ink-2);letter-spacing:.005em}
-.partner-logo img{max-height:64px;max-width:180px;object-fit:contain;filter:grayscale(1) brightness(.6);transition:filter .5s ease,opacity .5s ease;opacity:.78}
-.partner-card:hover .partner-logo img{filter:grayscale(0) brightness(1);opacity:1}
+.partner-logo{min-height:64px;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-style:italic;font-size:22px;font-weight:400;color:var(--ink-2);letter-spacing:.005em}
+.partner-logo img{max-height:120px;max-width:200px;object-fit:contain}
 .partner-name{font-family:var(--serif);font-size:18px;font-weight:400;line-height:1.3}
 .partner-name em{font-style:italic;color:var(--oxblood);font-weight:300}
 .partner-link{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--oxblood);opacity:.75;display:inline-flex;align-items:center;gap:8px}
@@ -510,11 +526,43 @@ footer{background:var(--ink);color:var(--ivory);padding:80px var(--gutter) 32px}
   </div>
 </section>
 
+<!-- ALLIANCE OVERVIEW -->
+<section class="alliance reveal" id="alliance">
+  <div class="alliance-head">
+    <span class="eyebrow">03 — Overview</span>
+    <h2 class="section-title">A powerful <em>alliance.</em></h2>
+    <p class="lede">RedLion Protection Group Ltd &amp; Premium International Protection Ltd are premium security companies dedicated to providing bespoke personalised Close Protection to Ultra High Net Worth Individuals (UHNWIs), corporate executives, statespersons, artists and prestigious brands.</p>
+  </div>
+
+  <div class="alliance-pair">
+    <div class="alliance-co">
+      <img src="assets/redlion-protection-group-logo.jpg" alt="RedLion Protection Group logo" width="1000" height="1000" loading="lazy" />
+      <p><strong>RedLion Protection Group Ltd</strong> was founded by Roland Buza, who brings over a decade of operational experience in safeguarding individuals, assets and properties.</p>
+      <p>RedLion Protection Group Ltd combines elite professionalism with a deeply personal, client-focused approach.</p>
+    </div>
+    <div class="alliance-amp" aria-hidden="true">&amp;</div>
+    <div class="alliance-co">
+      <img src="assets/premium-international-protection-logo.png" alt="Premium International Protection logo" width="1000" height="1000" loading="lazy" />
+      <p><strong>Premium International Protection Ltd</strong> was founded by Marek David, who with over 15 years of industry experience provides reliable, discreet, client focused protection. This extends from individual close protection tasks to large luxury residential, hospitality and event security settings.</p>
+    </div>
+  </div>
+
+  <div class="alliance-body">
+    <p>A strategic partnership between these two companies has established a powerful alliance which enables and equips them to expand their operational capacity across the globe.</p>
+    <p>While Marek focuses on developing and maintaining high-value client relationships through his extensive international network, Roland oversees day-to-day operations, ensuring precision, discretion and the highest standards of protection.</p>
+    <p>Both companies can deploy Close Protection officers at short notice anywhere including to the USA, the Middle East and Asia. All Close Protection officers are vetted, hold a valid SIA licence and receive rigorous training to ensure high professional competence and sound decision making under pressure.</p>
+    <p>Both companies can assist with and reduce any language barriers by speaking about ten European languages.</p>
+  </div>
+
+  <p class="alliance-quote">Reliability, consistency and uncompromising focus on client security and comfort is our trademark.</p>
+  <p class="alliance-contact">For more information about our services, contact us at <a href="mailto:office@redlionpg.com" data-contact="email-link">office@redlionpg.com</a>.</p>
+</section>
+
 <!-- WHY US / VALUES -->
 <section class="promise reveal">
   <div class="promise-head">
     <div>
-      <span class="eyebrow">03 — Why Choose Us</span>
+      <span class="eyebrow">04 — Why Choose Us</span>
       <h2 class="section-title" style="margin-top:20px">Values in <em>practice.</em></h2>
     </div>
     <p>A small group of operators, hand-picked for experience, temperament, and discretion — led by a Management Team that remains close to the work.</p>
@@ -544,7 +592,7 @@ footer{background:var(--ink);color:var(--ivory);padding:80px var(--gutter) 32px}
 <section class="services reveal" id="services">
   <div class="services-head">
     <div>
-      <span class="eyebrow">04 — Capabilities</span>
+      <span class="eyebrow">05 — Capabilities</span>
       <h2 class="section-title" style="margin-top:20px">Tailored protection &amp; <em>care services.</em></h2>
     </div>
     <p>We offer a wide range of security services — customised to meet the specific needs of each client, property, and programme.</p>
@@ -587,7 +635,7 @@ footer{background:var(--ink);color:var(--ivory);padding:80px var(--gutter) 32px}
 <!-- DEPARTMENTS WITH PHOTOS -->
 <section class="divisions reveal" id="divisions">
   <div class="divisions-head">
-    <span class="eyebrow">05 — Departments</span>
+    <span class="eyebrow">06 — Departments</span>
     <h2 class="section-title">Protect your property with <em>RedLion.</em></h2>
     <p class="lede">RedLion is structured as three specialist divisions, each led by operators with lived experience in their sector.</p>
   </div>
@@ -634,7 +682,7 @@ footer{background:var(--ink);color:var(--ivory);padding:80px var(--gutter) 32px}
 <!-- TEAM -->
 <section class="people reveal" id="team">
   <div class="people-head">
-    <span class="eyebrow">06 — Our People</span>
+    <span class="eyebrow">07 — Our People</span>
     <h2 class="section-title" style="margin-top:20px">The strength of RedLion is defined by the people <em>behind it.</em></h2>
     <p class="lede">Our team includes operational professionals, consultants, and trusted partners who bring experience, discipline, and professional standards to every deployment and training environment.</p>
   </div>
@@ -726,7 +774,7 @@ footer{background:var(--ink);color:var(--ivory);padding:80px var(--gutter) 32px}
 <!-- PARTNERS -->
 <section class="partners reveal" id="partners">
   <div class="partners-head">
-    <span class="eyebrow">07 — Partners</span>
+    <span class="eyebrow">08 — Partners</span>
     <h2 class="section-title" style="margin-top:20px">Trusted partners &amp; <em>affiliates.</em></h2>
     <p class="lede">RedLion works alongside a small circle of specialist partners — selected for their reputation, discretion, and shared standards.</p>
   </div>
@@ -774,7 +822,7 @@ footer{background:var(--ink);color:var(--ivory);padding:80px var(--gutter) 32px}
 <section class="contact reveal" id="contact">
   <div class="contact-grid">
     <div class="contact-left">
-      <span class="eyebrow">08 — Contact Us</span>
+      <span class="eyebrow">09 — Contact Us</span>
       <h2 class="section-title" style="margin-top:20px">Send us a <em>message.</em></h2>
       <p class="lede" style="margin-top:20px;color:var(--ink-2);max-width:40ch">Tell us as much — or as little — as you're comfortable with. We respond personally and in confidence.</p>
 

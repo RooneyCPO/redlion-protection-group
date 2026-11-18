@@ -132,7 +132,7 @@ Open the bio → three-dot menu (top right) → **Delete entry** → **Publish**
 These were intentionally locked because they don't change often, to keep the editor focused:
 
 - Hero section text (headline, tagline, subtitle)
-- Mission, Vision, Why Choose Us
+- Mission, Vision, Overview (the RedLion & Premium alliance), Why Choose Us
 - Accreditations strip (SIA-Licensed, Vetted Operators, etc.)
 - Page layout and design
 
